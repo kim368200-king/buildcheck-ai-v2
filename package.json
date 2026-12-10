@@ -1,0 +1,9 @@
+{
+  "name": "buildcheck-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BuildCheck AI - 집 매입 전 검토 (지도 + 건축물대장 API)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
