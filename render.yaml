@@ -13,9 +13,5 @@ services:
         sync: false
       - key: KAKAO_REST_KEY
         sync: false
-      - key: KAPT_KEY
-        sync: false
-      - key: BLD_LIFE_KEY
-        sync: false
       - key: RATE_LIMIT_PER_HOUR
         value: 30

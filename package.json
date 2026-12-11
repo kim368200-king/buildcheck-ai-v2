@@ -1,9 +1,13 @@
 {
   "name": "buildcheck-ai",
-  "version": "1.0.0",
+  "version": "3.0.0",
   "private": true,
-  "description": "BuildCheck AI - 집 매입 전 검토 (지도 + 건축물대장 API)",
+  "description": "BuildCheck AI - 매탄동 집 매입 검토",
   "main": "server.js",
-  "scripts": { "start": "node server.js" },
-  "engines": { "node": ">=18" }
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
 }
